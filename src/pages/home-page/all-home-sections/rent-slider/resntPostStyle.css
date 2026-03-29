@@ -1,0 +1,52 @@
+/* 🎯 RentPostSlider navigation arrows position fix */
+.rentPostSwiper {
+    position: relative;
+    padding-top: 15px;
+    /* একটু জায়গা রাখো যেন বাটন overlap না করে */
+}
+
+/* Swiper custom arrows styling */
+.swiper-button-next-custom::after,
+.swiper-button-prev-custom::after {
+    font-family: swiper-icons;
+    font-size: 18px;
+    color: #333;
+}
+
+.swiper-button-next-custom::after {
+    content: '›';
+}
+
+.swiper-button-prev-custom::after {
+    content: '‹';
+}
+
+/* Hover effect */
+.rentPostSwiper .swiper-button-prev:hover,
+.rentPostSwiper .swiper-button-next:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* ডান পাশে দুইটা একসাথে */
+.rentPostSwiper .swiper-button-prev {
+    right: 60px;
+    /* "Prev" arrow একটু বামে */
+    left: auto;
+}
+
+.rentPostSwiper .swiper-button-next {
+    right: 20px;
+    /* "Next" arrow একদম ডান পাশে */
+}
+
+@media only screen and (max-width: 650px){
+    .swiper-button-next-custom::after,
+        .swiper-button-prev-custom::after {
+            font-family: swiper-icons;
+            font-size: 18px;
+            color: #333;
+        }
+}
+
+

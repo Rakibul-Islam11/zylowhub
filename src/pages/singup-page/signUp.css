@@ -1,0 +1,8 @@
+.for_bg_singUp {
+    width: 100%;
+    height: 100vh;
+    background: url('../../assets/login-bg/reg-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}

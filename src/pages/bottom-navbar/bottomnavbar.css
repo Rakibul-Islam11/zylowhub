@@ -1,0 +1,70 @@
+/* এইটা আপনার global CSS ফাইলে রাখুন */
+.neon-glow {
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.7), 0 0 30px rgba(139, 92, 246, 0.6);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.2s ease-out forwards;
+}
+
+.neon-glow {
+    box-shadow:
+        0 0 10px rgba(255, 105, 180, 0.5),
+        0 0 20px rgba(147, 112, 219, 0.3),
+        0 0 30px rgba(138, 43, 226, 0.2);
+}
+
+/* Custom scrollbar for dropdown */
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c084fc;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a855f7;
+}
+
+/* SweetAlert2 Custom Styles */
+.custom-swal-popup {
+    border-radius: 15px;
+    border: 2px solid #4f46e5;
+}
+
+.custom-swal-title {
+    color: #4f46e5;
+    font-weight: 700;
+}
+
+.custom-swal-confirm-btn {
+    background: linear-gradient(to right, #4f46e5, #7c3aed) !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+}
+
+.custom-swal-cancel-btn {
+    background: linear-gradient(to right, #ef4444, #dc2626) !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+}

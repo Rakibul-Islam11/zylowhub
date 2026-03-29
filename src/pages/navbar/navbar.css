@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.exo-font {
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+
+    font-style: normal;
+}
+/* navbar.css */
+
+/* Custom animations */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 20px rgba(34, 211, 238, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(34, 211, 238, 0.8);
+    }
+}
+
+/* 3D Perspective */
+.perspective-1000 {
+    perspective: 1000px;
+}
+
+.transform-style-3d {
+    transform-style: preserve-3d;
+}
+
+/* Custom scrollbar for mobile menu */
+.overflow-y-auto::-webkit-scrollbar {
+    width: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+    background: rgba(34, 211, 238, 0.1);
+    border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+    background: rgba(34, 211, 238, 0.5);
+    border-radius: 10px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.8);
+}
+
+/* Animation delays */
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+/* Hover effects */
+.hover-lift {
+    transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+}
+
+/* Glass morphism effect */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Text shadow for better readability */
+.text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom gradient borders */
+.gradient-border {
+    border: double 2px transparent;
+    background-image: linear-gradient(white, white),
+        linear-gradient(to right, #06b6d4, #3b82f6);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+/* Smooth transitions for all interactive elements */
+nav * {
+    transition-property: color, background-color, border-color, transform, box-shadow;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Premium focus states */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #06b6d4;
+    outline-offset: 2px;
+    border-radius: 8px;
+}
+
+/* Loading animation for avatar */
+.avatar-loading {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Mobile menu backdrop blur enhancement */
+@media (max-width: 1023px) {
+    .backdrop-blur-sm {
+        backdrop-filter: blur(12px);
+    }
+}
+
+/* Premium hover effects for desktop */
+@media (max-width: 1256px) {
+    .keft_cus{
+        
+    }
+}
+@media (min-width: 1024px) {
+    .nav-item:hover {
+        transform: translateY(-2px) scale(1.02);
+    }
+
+    .dropdown-item:hover {
+        transform: translateX(8px);
+    }
+}
